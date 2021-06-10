@@ -68,8 +68,9 @@ This diagram was created in Visual Studio, but it is a feature that must be adde
 | 03 | Invalid number | choice = "miles" | Error Message | Invalid Input Digits only allowed | ok |
 ## Evaluation (20 Marks)
 *The student should add five limitations or useful extensions that could be added to the application*
-1. An impro
-2. Improvement, Extension or limitation
-3. Improvement, Extension or limitation
-4. Improvement, Extension or limitation
-5. Improvement, Extension or limitation
+1. An improvement would be if it could show the formula for each calculation/result
+2. An improvement would be if the application could be if the program could have animation to make it more visually apealing
+3. An limitation is that it doesn't show a history of calculation made in the program 
+4. An limitation is that it doesn't allow you to automatically continue with the previous result such as in a calculator using the Ans key
+5. An improvement would be if it would also convert kilometres, yards, inches
+6. An improvement would be if it could also convert different weight ie. pounds to kg
