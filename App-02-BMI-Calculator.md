@@ -52,32 +52,32 @@ For most adults, BMI gives a good estimate of your weight-related health risks. 
 ![BMI Chart](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/BMI_Chart.jpg)
 ### Black Box **OR** Unit Tests (48 Marks)
 *The student should either create a table of Black Box tests which tests the lowest and highest values for each health category and for each unit system (Metric and Imperial) (24 tests) OR should create 24 Unit tests*
-| Test No | Unit | Height | Weight| Expected Result low | Expected Result High | Actual result | Comment |
-|:---:|-----|------|------|------|------|------|------|
-| 01 | Metric | miles = 1.0 | 5280 | 5280 | ok |  |  |
-| 02 | Metric | miles = 2.0 | 10560 |10560 | ok |  |  |
-| 03 | Metric | feet = 5280 | 1.0 | 1.0 | ok|  |  |  |
-| 04 | Metric | feet = 10560 | 2.0 | 2.0 |ok |  |  |  |
-| 05 | Metric | miles = 1.0 | 1609.34 | 1609.34 | ok |  |  |  |
-| 06 | Metric | miles = 1.0 | 3218.69 | 3218.69 | ok |  |  |  |
-| 07 | Metric | metres = 1609.34 | 1.0 | 1.0 | ok |  |  |  |
-| 08 | Metric | metres = 3218.69 | 2.0 | N/A |  |  |  |  |
-| 09 | Metric | metres = 1.0 | 3.28084 | 3.28084 | ok |  |  |  |
-| 10 | Metric | metres = 2.0 | 6.56168 | 6.56168 | ok |  |  |  |
-| 11 | Metric | feet = 3.28084 | 1.0 | 1.0 | ok |  |  |  |    
-| 12 | Metric | feet = 6.56168 | 2.0 | 2.0 | ok |  |  |  |
-| 13 | Imperial | feet = 6.56168 | 2.0 | 2.0 | ok |  |  |  | 
-| 14 | Imperial | feet = 6.56168 | 2.0 | 2.0 | ok |  |  |  | 
-| 15 | Imperial | feet = 6.56168 | 2.0 | 2.0 | ok |  |  |  | 
-| 16 | Imperial | feet = 6.56168 | 2.0 | 2.0 | ok |  |  |  | 
-| 17 | Imperial | feet = 6.56168 | 2.0 | 2.0 | ok |  |  |  | 
-| 18 | Imperial | feet = 6.56168 | 2.0 | 2.0 | ok |  |  |  | 
-| 19 | Imperial | feet = 6.56168 | 2.0 | 2.0 | ok |  |  |  | 
-| 20 | Imperial | feet = 6.56168 | 2.0 | 2.0 | ok |  |  |  | 
-| 21 | Imperial | feet = 6.56168 | 2.0 | 2.0 | ok |  |  |  | 
-| 22 | Imperial | feet = 6.56168 | 2.0 | 2.0 | ok |  |  |  |
-| 23 | Imperial | feet = 6.56168 | 2.0 | 2.0 | ok |  |  |  |
-| 24 | Imperial | feet = 6.56168 | 2.0 | 2.0 | ok |  |  |  |      
+| Test No | Unit | Height | Weight| Expected Result low | Actual result | Comment |
+|:---:|-----|------|------|------|------|------|
+| 01 | Metric | 175cm | 56.35kg | 5280 | ok |  |   
+| 02 | Metric | 175cm | 10560 | 10560 | ok |  |  
+| 03 | Metric | 175cm | 1.0 | 1.0 | ok|  |  |  
+| 04 | Metric | 175cm | 2.0 | 2.0 |ok |  |  |  
+| 05 | Metric | 175cm | 1609.34 | 1609.34 | ok |  |  |  
+| 06 | Metric | 175cm | 3218.69 | 3218.69 | ok |  |  |  
+| 07 | Metric | 175cm | 1.0 | 1.0 | ok |  |  |  
+| 08 | Metric | 175cm | 2.0 | N/A |  |  |  |  
+| 09 | Metric | 175cm | 3.28084 | 3.28084 | ok |  |  |  
+| 10 | Metric | 175cm | 6.56168 | 6.56168 | ok |  |  |  
+| 11 | Metric | 175cm | 1.0 | 1.0 | ok |  |  |      
+| 12 | Metric | 175cm | 2.0 | 2.0 | ok |  |  |  
+| 13 | Imperial | 5"9 | 2.0 | 2.0 | ok |  |  |  
+| 14 | Imperial | 5"9 | 2.0 | 2.0 | ok |  |  |   
+| 15 | Imperial | 5"9 | 2.0 | 2.0 | ok |  |  |   
+| 16 | Imperial | 5"9 | 2.0 | 2.0 | ok |  |  |   
+| 17 | Imperial | 5"9 | 2.0 | 2.0 | ok |  |  |   
+| 18 | Imperial | 5"9 | 2.0 | 2.0 | ok |  |  |   
+| 19 | Imperial | 5"9 | 2.0 | 2.0 | ok |  |  |   
+| 20 | Imperial | 5"9 | 2.0 | 2.0 | ok |  |  |   
+| 21 | Imperial | 5"9 | 2.0 | 2.0 | ok |  |  |   
+| 22 | Imperial | 5"9 | 2.0 | 2.0 | ok |  |  |  
+| 23 | Imperial | 5"9 | 2.0 | 2.0 | ok |  |  |  
+| 24 | Imperial | 5"9 | 2.0 | 2.0 | ok |  |  |        
 
 **Black Box Tests**
 | Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
