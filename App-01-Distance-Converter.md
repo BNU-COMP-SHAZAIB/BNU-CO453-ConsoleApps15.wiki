@@ -54,7 +54,7 @@ This diagram was created in Visual Studio, but it is a feature that must be adde
 | 05 | Miles to Metres | miles = 1.0 | 1609.34 | 1609.34 | ok |
 | 06 | Miles to Metres | miles = 1.0 | 3218.69 | 3218.69 | ok |
 | 07 | Metres to Miles | metres = 1609.34 | 1.0 | 1.0 | ok |
-| 08 | Miles to Metres | metres = 3218.69 | 2.0 | 2.0 | ok |
+| 08 | Miles to Metres | metres = 3218.69 | 2.0 | N/A | cannot input metres if im converting miles |
 | 09 | Metres to Feet | metres = 1.0 | 3.28084 | 3.28084 | ok |
 | 10 | Metres to Feet | metres = 2.0 | 6.56168 | 6.56168 | ok |
 | 11 | Feet to Metres | feet = 3.28084 | 1.0 | 1.0 | ok |
@@ -63,12 +63,12 @@ This diagram was created in Visual Studio, but it is a feature that must be adde
 ## Invalid Data
 | Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
 |:---:|-----|------|------|------|------|
-| 01 | Invalid distance | miles = 1.0m | Error Message |  | |
-| 02 | Invalid unit | choice = 55 | Error Message |  | |
-| 03 | Invalid number | choice = "miles" | Error Message |  | |
+| 01 | Invalid distance | miles = 1.0m | Error Message | Invalid Input Digits only allowed | ok |
+| 02 | Invalid unit | choice = 55 | Error Message | Invalid Choice | ok |
+| 03 | Invalid number | choice = "miles" | Error Message | Invalid Input Digits only allowed | ok |
 ## Evaluation (20 Marks)
 *The student should add five limitations or useful extensions that could be added to the application*
-1. Improvement, Extension or limitation
+1. An impro
 2. Improvement, Extension or limitation
 3. Improvement, Extension or limitation
 4. Improvement, Extension or limitation
