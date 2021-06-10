@@ -82,7 +82,7 @@ For most adults, BMI gives a good estimate of your weight-related health risks. 
 **Black Box Tests**
 | Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
 |:---:|-----|------|------|------|------|
-| 01 | Display BAME message | weight = 200kg, height = 1m | BMI = 200 and shows BAME message and Obese Class III |  | ok was expected |  
+| 01 | Display BAME message | weight = 200kg, height = 1m | BMI = 200 and shows BAME message and weight class | BMI = 200 BAME message and Obese Class III | ok was expected |  
 | 02 | Invalid unit as number | choice = 40 | Error Message |Error: Invalid Unit Choice  | ok |  
 | 03 | Invalid unit as word | choice = kg | Error Message | Error: Invalid Unit Choice | Works as expected |  
 | 04 | Invalid height | height = -30 | Error message | Error: Invalid Unit Choice | ok was expected |  
