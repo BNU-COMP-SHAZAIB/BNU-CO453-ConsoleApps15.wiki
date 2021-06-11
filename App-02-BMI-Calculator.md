@@ -37,12 +37,12 @@ For most adults, BMI gives a good estimate of your weight-related health risks. 
 1. Starting the Application
 2. Inputting values
 3. Outputting results
-4. Displaying a message to BAME groups    
-  
-### Web Screen Shots (12 Marks)    
-![Screen Shot](https://github.com/BNU-COMP-SHAZAIB/BNU-CO453-![BMI Chart]
+4. Displaying a message to BAME groups
+![Screen Shot](https://github.com/BNU-COMP-SHAZAIB/BNU-CO453-ConsoleApps15/blob/master/ConsoleAppProject/App02/testing%20screenshots%202/app%202%20mainpage.png)
 ![Screen Shot](https://github.com/BNU-COMP-SHAZAIB/BNU-CO453-ConsoleApps15/blob/master/ConsoleAppProject/App02/testing%20screenshots%202/bmi%20imperial.png)
 ![Screen Shot](https://github.com/BNU-COMP-SHAZAIB/BNU-CO453-ConsoleApps15/blob/master/ConsoleAppProject/App02/testing%20screenshots%202/bmi%20main.png)    
+  
+### Web Screen Shots (12 Marks)        
     
 ### BMI Chart Used
 ![BMI Chart](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/BMI_Chart.jpg)
