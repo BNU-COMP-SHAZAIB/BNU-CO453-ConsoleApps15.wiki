@@ -58,26 +58,26 @@ For most adults, BMI gives a good estimate of your weight-related health risks. 
 | 02 | Metric Lower | 175cm | 31kg | 10 Underweight | 10 Underweight | As expected |  
 | 03 | Metric Upper | 175cm | 76.26 | 24.9 Normal | 24.9 Normal | As expected |  
 | 04 | Metric Lower | 175cm | 57kg | 18.5 Normal |18.5 Normal | As expected |  
-| 05 | Metric Upper | 175cm | 1609.34 | 29.9 Overweight | 29.9 Overweight | As expected |  
-| 06 | Metric Lower | 175cm | 3218.69 | 25 Overweight | 25 Overweight | As expected |  
-| 07 | Metric Upper | 175cm | 1.0 | 34.9 Obese Class I | Obese Class I | As expected |  
-| 08 | Metric Lower | 175cm | 2.0 | Obese Class I | Obese Class I | As expected |  
-| 09 | Metric Upper | 175cm | 3.28084 | Obese Class II | Obese Class II | As expected |  
-| 10 | Metric Lower | 175cm | 6.56168 | Obese Class II | Obese Class II | As expected |  
-| 11 | Metric Upper | 175cm | 1.0 | Obese Class III | Obese Class III | As expected |      
-| 12 | Metric Lower | 175cm | 2.0 | Obese Class III | Obese Class III | As expected |  
-| 13 | Imperial Upper | 5"9 | 2.0 | 2.0 |  | As expected |  
-| 14 | Imperial Lower | 5"9 | 2.0 | 2.0 | ok |  | As expected |   
-| 15 | Imperial Upper | 5"9 | 2.0 | 2.0 | ok |  | As expected |   
-| 16 | Imperial Lower | 5"9 | 2.0 | 2.0 | ok |  | As expected |   
-| 17 | Imperial Upper | 5"9 | 2.0 | 2.0 | ok |  | As expected |   
-| 18 | Imperial Lower | 5"9 | 2.0 | 2.0 | ok |  | As expected |   
-| 19 | Imperial Upper | 5"9 | 2.0 | 2.0 | ok |  | As expected |   
-| 20 | Imperial Lower | 5"9 | 2.0 | 2.0 | ok |  | As expected |   
-| 21 | Imperial Upper | 5"9 | 2.0 | 2.0 | ok |  | As expected |   
-| 22 | Imperial Lower | 5"9 | 2.0 | 2.0 | ok |  | As expected |  
-| 23 | Imperial Upper | 5"9 | 2.0 | 2.0 | ok |  | As expected |  
-| 24 | Imperial Lower | 5"9 | 2.0 | 2.0 | ok |  | As expected |        
+| 05 | Metric Upper | 175cm | 91.57kg | 29.9 Overweight | 29.9 Overweight | As expected |  
+| 06 | Metric Lower | 175cm | 76.56kg | 25 Overweight | 25 Overweight | As expected |  
+| 07 | Metric Upper | 175cm | 106.88kg| 34.9 Obese Class I | 34.9 Obese Class I | As expected |  
+| 08 | Metric Lower | 175cm | 91.88kg | 30 Obese Class I | 30 Obese Class I | As expected |  
+| 09 | Metric Upper | 175cm | 122.19kg | 39.9 Obese Class II | 39.9 Obese Class II | As expected |  
+| 10 | Metric Lower | 175cm | 107.19kg | 35 Obese Class II | 35 Obese Class II | As expected |  
+| 11 | Metric Upper | 175cm | 200kg | 65.3 Obese Class III | 65.3 Obese Class III | As expected |      
+| 12 | Metric Lower | 175cm | 122.5kg | 40 Obese Class III | 40 Obese Class III | As expected |  
+| 13 | Imperial Upper | 5"9 | 124.61lb | 18.4 Underweight | 18.4 Underweight | As expected  |  
+| 14 | Imperial Lower | 5"9 | 67.72lb | 10 Underweight | 10 Underweight | As expected  |   
+| 15 | Imperial Upper | 5"9 | 168.63lb | 24.9 Normal | 24.9 Normal | As expected |    
+| 16 | Imperial Lower | 5"9 | 125.29lb | 18.5 Normal |18.5 Normal | As expected |   
+| 17 | Imperial Upper | 5"9 |  202.49lb | 29.9 Overweight | 29.9 Overweight | As expected |   
+| 18 | Imperial Lower | 5"9 | 169.31lb | 25 Overweight | 25 Overweight | As expected |  
+| 19 | Imperial Upper | 5"9 | 236.36lb | 34.9 Obese Class I | 34.9 Obese Class I | As expected |   
+| 20 | Imperial Lower | 5"9 | 203.17lb | 30 Obese Class I | 30 Obese Class I | As expected |  
+| 21 | Imperial Upper | 5"9 | 270.22lb | 39.9 Obese Class II | 39.9 Obese Class II | As expected |   
+| 22 | Imperial Lower | 5"9 | 237.03lb | 35 Obese Class II | 35 Obese Class II | As expected |  
+| 23 | Imperial Upper | 5"9 | 406.34lb | 60 Obese Class III | 40 Obese Class III | As expected |  
+| 24 | Imperial Lower | 5"9 | 270.9lb | 40 Obese Class III | 40 Obese Class III | As expected |        
 
 **Black Box Tests**
 | Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
