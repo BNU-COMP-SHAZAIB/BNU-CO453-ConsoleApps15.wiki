@@ -87,8 +87,8 @@ For most adults, BMI gives a good estimate of your weight-related health risks. 
 
 ## Evaluation (20 Marks)
 *The student should add five limitations or useful extensions that could be added to the application*
-1. Improvement, Extension or limitation
-2. Improvement, Extension or limitation
-3. Improvement, Extension or limitation
-4. Improvement, Extension or limitation
-5. Improvement, Extension or limitation
+1. Sex - A limitation with my application is that it does not take into account the gender of the user so the results may not be as accurate as they should be, this is because ones biological sex can have a big impact due to BMI being calculated separately for both genders. If in future my app ould incorporate this it would be increase its accuracy dramatical and benefit more users.
+2. Health Advice  - After the user receives their BMI value, it would be very helpful to them if the application had advice on how reach a healthy BMI ( such as dietary advice and calorie intake for the user) if the user doesn't have one also relevant links that would direct the user to NHS pages on how to seek professional help and advice. If the user has a healthy BMI the application should reward them with a happy message such as good job keep it up, thus it can psychology reward users for being healthy.
+3. Drop Menu - a drop down menu that could allow the user to switch between Metric and Imperial at any moment throughout the applications use would make it very convenient and easy for the user to switch between the two units. This would increase the usability and make the app easier to use for multiple users without needing to reset the application.
+4. BMI Chart - A BMI chart on the app would help the user easily identify what healthy weight ranges are for their height, and if the user is young and still increasing in height they, or a parent could use it to keep track of their child's BMI throughout his or her growth (puberty). This could increase the use case of the app and allow tracking of the BMI through growth.
+5. Weight lose - After the user is given their BMI and there weight class, they should be told how much weight in the unit chosen they should lose in order for them to reach a healthy BMI in comparison to their weight and height. This would improve the use case of the app as this gives users a target and they can comeback and see how close they are to reaching it.
