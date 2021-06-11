@@ -50,8 +50,9 @@ For most adults, BMI gives a good estimate of your weight-related health risks. 
     
 ### BMI Chart Used
 ![BMI Chart](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/BMI_Chart.jpg)
-(https://github.com/BNU-COMP-SHAZAIB/BNU-CO453-ConsoleApps15/blob/master/ConsoleAppProject/App02/testing%20screenshots%202/bmi%20imperial.png)
-(https://github.com/BNU-COMP-SHAZAIB/BNU-CO453-ConsoleApps15/blob/master/ConsoleAppProject/App02/testing%20screenshots%202/bmi%20main.png)
+![BMI Chart](https://github.com/BNU-COMP-SHAZAIB/BNU-CO453-![BMI Chart]
+![BMI Chart](https://github.com/BNU-COMP-SHAZAIB/BNU-CO453-ConsoleApps15/blob/master/ConsoleAppProject/App02/testing%20screenshots%202/bmi%20imperial.png)
+![BMI Chart](https://github.com/BNU-COMP-SHAZAIB/BNU-CO453-ConsoleApps15/blob/master/ConsoleAppProject/App02/testing%20screenshots%202/bmi%20main.png)
 ### Black Box **OR** Unit Tests (48 Marks)
 *The student should either create a table of Black Box tests which tests the lowest and highest values for each health category and for each unit system (Metric and Imperial) (24 tests) OR should create 24 Unit tests*
 | Test No | Unit | Height | Weight| Expected Result | Actual result | Comment |
