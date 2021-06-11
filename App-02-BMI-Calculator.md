@@ -52,32 +52,32 @@ For most adults, BMI gives a good estimate of your weight-related health risks. 
 ![BMI Chart](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/BMI_Chart.jpg)
 ### Black Box **OR** Unit Tests (48 Marks)
 *The student should either create a table of Black Box tests which tests the lowest and highest values for each health category and for each unit system (Metric and Imperial) (24 tests) OR should create 24 Unit tests*
-| Test No | Unit | Height | Weight| Expected Result low | Actual result | Comment |
+| Test No | Unit | Height | Weight| Expected Result | Actual result | Comment |
 |:---:|-----|------|------|------|------|------|
-| 01 | Metric | 175cm | 56.35kg | 5280 | ok |  |   
-| 02 | Metric | 175cm | 10560 | 10560 | ok |  |  
-| 03 | Metric | 175cm | 1.0 | 1.0 | ok|  |  |  
-| 04 | Metric | 175cm | 2.0 | 2.0 |ok |  |  |  
-| 05 | Metric | 175cm | 1609.34 | 1609.34 | ok |  |  |  
-| 06 | Metric | 175cm | 3218.69 | 3218.69 | ok |  |  |  
-| 07 | Metric | 175cm | 1.0 | 1.0 | ok |  |  |  
-| 08 | Metric | 175cm | 2.0 | N/A |  |  |  |  
-| 09 | Metric | 175cm | 3.28084 | 3.28084 | ok |  |  |  
-| 10 | Metric | 175cm | 6.56168 | 6.56168 | ok |  |  |  
-| 11 | Metric | 175cm | 1.0 | 1.0 | ok |  |  |      
-| 12 | Metric | 175cm | 2.0 | 2.0 | ok |  |  |  
-| 13 | Imperial | 5"9 | 2.0 | 2.0 | ok |  |  |  
-| 14 | Imperial | 5"9 | 2.0 | 2.0 | ok |  |  |   
-| 15 | Imperial | 5"9 | 2.0 | 2.0 | ok |  |  |   
-| 16 | Imperial | 5"9 | 2.0 | 2.0 | ok |  |  |   
-| 17 | Imperial | 5"9 | 2.0 | 2.0 | ok |  |  |   
-| 18 | Imperial | 5"9 | 2.0 | 2.0 | ok |  |  |   
-| 19 | Imperial | 5"9 | 2.0 | 2.0 | ok |  |  |   
-| 20 | Imperial | 5"9 | 2.0 | 2.0 | ok |  |  |   
-| 21 | Imperial | 5"9 | 2.0 | 2.0 | ok |  |  |   
-| 22 | Imperial | 5"9 | 2.0 | 2.0 | ok |  |  |  
-| 23 | Imperial | 5"9 | 2.0 | 2.0 | ok |  |  |  
-| 24 | Imperial | 5"9 | 2.0 | 2.0 | ok |  |  |        
+| 01 | Metric Upper | 175cm | 56.35kg | 18.4 Underweight | 18.4 Underweight | As expected  |   
+| 02 | Metric Lower | 175cm | 31kg | 10 Underweight | 10 Underweight | As expected |  
+| 03 | Metric Upper | 175cm | 76.26 | 24.9 Normal | 24.9 Normal | As expected |  
+| 04 | Metric Lower | 175cm | 57kg | 18.5 Normal |18.5 Normal | As expected |  
+| 05 | Metric Upper | 175cm | 1609.34 | 29.9 Overweight | 29.9 Overweight | As expected |  
+| 06 | Metric Lower | 175cm | 3218.69 | 25 Overweight | 25 Overweight | As expected |  
+| 07 | Metric Upper | 175cm | 1.0 | 34.9 Obese Class I | Obese Class I | As expected |  
+| 08 | Metric Lower | 175cm | 2.0 | Obese Class I | Obese Class I | As expected |  
+| 09 | Metric Upper | 175cm | 3.28084 | Obese Class II | Obese Class II | As expected |  
+| 10 | Metric Lower | 175cm | 6.56168 | Obese Class II | Obese Class II | As expected |  
+| 11 | Metric Upper | 175cm | 1.0 | Obese Class III | Obese Class III | As expected |      
+| 12 | Metric Lower | 175cm | 2.0 | Obese Class III | Obese Class III | As expected |  
+| 13 | Imperial Upper | 5"9 | 2.0 | 2.0 |  | As expected |  
+| 14 | Imperial Lower | 5"9 | 2.0 | 2.0 | ok |  | As expected |   
+| 15 | Imperial Upper | 5"9 | 2.0 | 2.0 | ok |  | As expected |   
+| 16 | Imperial Lower | 5"9 | 2.0 | 2.0 | ok |  | As expected |   
+| 17 | Imperial Upper | 5"9 | 2.0 | 2.0 | ok |  | As expected |   
+| 18 | Imperial Lower | 5"9 | 2.0 | 2.0 | ok |  | As expected |   
+| 19 | Imperial Upper | 5"9 | 2.0 | 2.0 | ok |  | As expected |   
+| 20 | Imperial Lower | 5"9 | 2.0 | 2.0 | ok |  | As expected |   
+| 21 | Imperial Upper | 5"9 | 2.0 | 2.0 | ok |  | As expected |   
+| 22 | Imperial Lower | 5"9 | 2.0 | 2.0 | ok |  | As expected |  
+| 23 | Imperial Upper | 5"9 | 2.0 | 2.0 | ok |  | As expected |  
+| 24 | Imperial Lower | 5"9 | 2.0 | 2.0 | ok |  | As expected |        
 
 **Black Box Tests**
 | Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
